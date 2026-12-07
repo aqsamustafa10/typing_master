@@ -151,3 +151,4 @@ typing_master_challange/
 | Java Version | 17 (LTS) |
 | JavaFX Version | 17.0.8 |
 | Network | LAN TCP Sockets (offline, no internet) |
+"# typing_master" 
